@@ -1,0 +1,840 @@
+.blog-swap-sustain {
+    display: flex;
+    align-items: center;
+    background: #000 !important ;
+    color: #fff !important;
+    border: 1px solid #000;
+    padding: 0;
+    cursor: pointer;
+    position: relative;
+    /* Responsive Widths */
+    width: 200px !important; 
+    height: 50px;
+    overflow: hidden; 
+    transition: transform 0.3s ease;
+    border-radius:5px;
+    z-index: 5;
+}
+.star-filled {
+  margin-right: 2px;
+  display: inline-block;
+}
+
+
+
+.massive-text-sustain:hover{
+  transform:scale(1.1);
+}
+/* THE arrow-sustain (Left to Right Slide) */
+.blog-swap-sustain .arrow-sustain {
+    position: absolute;
+    left: 0;
+    background: #fff !important;
+    color: #000  !important;
+    width: 50px; 
+    height: 90%!important;
+    margin:3px !important;
+    display: flex;
+    border-radius:5px;
+    align-items: center;
+    justify-content: center;
+    /* Smooth Cubic-Bezier Transition */
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), background 0.3s ease;
+    z-index: 2;
+}
+
+/* THE text-sustain (Right to Left Slide) */
+.blog-swap-sustain .text-sustain {
+    width: 100%;
+    text-sustain-align: center;
+    padding-left: 45px; /* arrow-sustain space-ai thavirkka */
+    font-size: 11px;
+    font-weight: 800;
+    white-space: nowrap;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* --- THE HOVER MOTION --- */
+/* arrow-sustain moves to the very end of the button */
+.blog-swap-sustain:hover .arrow-sustain {
+    transform: translateX(280%); /* 200px button - 50px arrow-sustain = 150px shift */
+}
+
+/* text-sustain moves to the left side */
+.blog-swap-sustain:hover .text-sustain {
+    transform: translateX(-45px); 
+}
+.blog-swap-sustain:hover{
+  transform: scale(1.01) !important;
+}
+.massive-text-sustain{
+  font-family: 'Michroma', sans-serif !important;
+  text-sustain-transform: uppercase;
+  text-sustain-shadow: 8px 0px 0px currentColor, -1px 0px 0px currentColor;
+}
+
+.info-title{
+  font-family: 'Michroma', sans-serif !important;
+  text-sustain-transform: uppercase;
+}
+
+@media (max-width: 1440px) {
+    .blog-swap-sustain {
+        width: 170px !important; /* Smallest screens-kku button size kuraiyum */
+        height: 42px;
+    }
+    .blog-swap-sustain .arrow-sustain {
+        width: 42px;
+    }
+    .blog-swap-sustain .text-sustain {
+        font-size: 9px;
+        padding-left: 35px;
+    }
+    .blog-swap-sustain:hover .arrow-sustain {
+        transform: translateX(115px) !important; /* 170px - 42px */
+    }
+    .blog-swap-sustain:hover .text-sustain {
+        transform: translateX(-35px);
+    }
+}
+
+@media (max-width: 1024px) {
+    .blog-swap-sustain {
+        width: 150px !important; /* Smallest screens-kku button size kuraiyum */
+        height: 42px;
+    }
+    .blog-swap-sustain .arrow-sustain {
+        width: 42px;
+    }
+    .blog-swap-sustain .text-sustain {
+        font-size: 9px;
+        padding-left: 35px;
+    }
+    .blog-swap-sustain:hover .arrow-sustain {
+        transform: translateX(107px) !important; /* 170px - 42px */
+    }
+    .blog-swap-sustain:hover .text-sustain {
+        transform: translateX(-35px);
+    }
+}
+
+/* Mobile Responsiveness (For Phone Screens) */
+@media (max-width: 576px) {
+    .blog-swap-sustain { /* Smallest screens-kku button size kuraiyum */
+        height: 42px;
+    }
+    .blog-swap-sustain .arrow-sustain {
+        width: 42px;
+    }
+    .blog-swap-sustain .text-sustain {
+        font-size: 9px;
+        padding-left: 35px;
+    }
+    .blog-swap-sustain:hover .arrow-sustain {
+        transform: translateX(99px) !important; /* 170px - 42px */
+    }
+    .blog-swap-sustain:hover .text-sustain {
+        transform: translateX(-35px);
+    }
+}
+
+.sustainable-section {
+  background-color: #ffffff;
+  /* Top/Bottom hide aaguratha thadukka min-height mukkiyam */
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Images cut aagaama irukka overflow visible veikanum */
+  overflow: hidden; 
+  position: relative;
+  padding: 150px 0;
+}
+
+.orbital-container {
+  position: relative;
+  width: 650px; /* Small orbit round logic */
+  height: 650px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* CLOCKWISE: Main orbit suthum pothu images path-la move aagum */
+.orbit-wrapper-main {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  animation: mainOrbitRotate 45s linear infinite;
+}
+
+@keyframes mainOrbitRotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.orbit-item {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 180px;
+  height: 120px;
+  margin-top: -60px;
+  margin-left: -90px;
+  /* Images-ai circle path-la thalli vekkum */
+  transform: rotate(calc(var(--index) * (360deg / var(--total)))) translate(320px);
+}
+
+/* STABILIZER (ANTI-ROTATE): Macha, ithu thaan image-ai thirumba vidama straight-ah vekkum */
+.stabilizer {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Opposite rotation makes the internal image stay vertical */
+  animation: stayStraightVertical 45s linear infinite;
+}
+
+@keyframes stayStraightVertical {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-360deg); }
+}
+
+.orbit-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+/* CENTER CONTENT */
+.center-content {
+  z-index: 20;
+  max-width: 400px;
+  position: relative;
+}
+
+.main-title {
+  font-size: 20px; /* Proportional scaling */
+  font-weight: 900;
+  line-height: 1.1;
+  color: #000;
+  margin-top: 10px;
+  text-sus-transform: uppercase;
+}
+
+/* Drive Innovation Button Style */
+.drive-btn {
+  display: flex;
+  border: 2px solid #000;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  margin: 20px auto 0;
+  align-items: stretch;
+}
+
+.arrow-sus {
+  background: #fff;
+  color: #000;
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: 2px solid #000;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.text-sus {
+  background: #000;
+  color: #fff;
+  padding: 0 25px;
+  display: flex;
+  align-items: center;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+}
+/* --- ORBIT WRAPPER --- */
+.orbit-wrapper-main {
+  position: absolute;
+  width: 600px;  /* Intha size unga design-ku etha maari mathikkonga */
+  height: 600px;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: orbit-rotation 40s linear infinite; /* Main Orbit Animation */
+}
+
+/* --- INDIVIDUAL ITEM POSITIONING --- */
+.orbit-item {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 140px;  /* Image container size */
+  height: 100px;
+  margin-top: -50px; /* Centering trick */
+  margin-left: -70px;
+
+  /* Calc logic to place images in a circle */
+  transform: 
+    rotate(calc(360deg / var(--total) * var(--index))) 
+    translate(300px) 
+    rotate(calc(-360deg / var(--total) * var(--index))); 
+    /* ^ Melulla line image-ah circle-la vekkum */
+}
+
+/* --- STABILIZER (The Real Fix) --- */
+.stabilizer {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  /* Ippo orbit suthum podhu, athuku opposite-ah image-ah rotate panrom */
+  animation: counter-rotation 40s linear infinite;
+}
+.orbit-contents p{
+
+font-size:13px;
+
+line-height:1.2;
+text-align:justify;
+
+color:#fffff;
+
+}
+
+.orbit-name{
+  font-size:22px;
+}
+
+.orbit-img {
+  width: 110%;
+  height: 100%;
+  /* border-radius: 15px; */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  object-fit: cover;
+  border: 1px solid #fff;
+}
+
+/* --- ANIMATIONS --- */
+
+/* Main Orbit suthurathuku */
+@keyframes orbit-rotation {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* Image straight-ah irukkurathuku (Counter Rotate) */
+@keyframes counter-rotation {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-360deg); } /* Notice the negative sign */
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  .orbit-wrapper-main {
+    width: 350px;
+    height: 350px;
+  }
+  .orbit-item {
+    width: 100px;
+    transform: rotate(calc(360deg / var(--total) * var(--index))) translate(180px) rotate(calc(-360deg / var(--total) * var(--index)));
+  }
+}
+/* BUTTON CONTAINER */
+.drive-btn {
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid #000;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  margin-top: 2px;
+  overflow: hidden; /* Excess animation veliya theriyaama irukka */
+  transition: all 0.3s ease;
+}
+
+/* arrow-sus BOX (WHITE PART) */
+.arrow-sus {
+  background: #fff;
+  color: #000;
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: 2px solid #000;
+  font-size: 20px;
+  font-weight: bold;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Bouncy effect */
+}
+
+/* text-sus BOX (BLACK PART) */
+.text-sus {
+  background: #000;
+  color: #fff;
+  padding: 0 30px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 1000;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+/* --- HOVER ANIMATIONS --- */
+
+/* 1. Button full-ah light-ah mela thookura mathiri */
+.drive-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* 2. arrow-sus-ah mattum light-ah rotate panni mela thookuvom */
+.drive-btn:hover .arrow-sus {
+  background: #f0f0f0; /* Light grey on hover */
+  transform: scale(1.1);
+}
+
+/* 3. arrow-sus icon move aagura effect (Optional) */
+.drive-btn:hover .arrow-sus::after {
+  display: inline-block;
+  content: '→';
+  position: absolute;
+  animation: arrow-susSlide 0.6s infinite;
+}
+
+/* 4. text-sus konjam expand aagura mathiri */
+.drive-btn:hover .text-sus {
+  padding: 0 40px;
+  background: #222; /* Darker black */
+}
+
+/* arrow-sus SLIDE ANIMATION */
+@keyframes arrow-susSlide {
+  0% { transform: translateX(0); opacity: 1; }
+  50% { transform: translateX(5px); opacity: 0.5; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+/* ACTIVE/CLICK EFFECT */
+.drive-btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+/* ============================= */
+/* MOBILE ROTATING ORBIT FIX */
+/* ============================= */
+
+@media (max-width: 768px) {
+
+  .sustainable-section {
+    padding: 100px 20px;
+    min-height: auto;
+  }
+
+  .orbital-container {
+    width: 320px;
+    height: 320px;
+  }
+
+  .orbit-wrapper-main {
+    width: 320px;
+    height: 320px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: orbit-rotation 60s linear infinite; /* Slow for mobile */
+  }
+
+  .orbit-item {
+    width: 80px;
+    height: 60px;
+    margin-top: -30px;
+    margin-left: -40px;
+
+    transform:
+      rotate(calc(360deg / var(--total) * var(--index)))
+      translate(130px)
+      rotate(calc(-360deg / var(--total) * var(--index)));
+  }
+
+  .stabilizer {
+    animation: counter-rotation 60s linear infinite;
+  }
+
+  .orbit-img {
+    border-radius: 10px;
+  }
+
+  .center-content {
+    max-width: 260px;
+    text-sus-align: center;
+  }
+
+  .main-title {
+    font-size: 18px;
+    line-height: 1.3;
+    color: #000;
+  }
+
+  .drive-btn {
+    margin-top: 15px;
+  }
+
+  .arrow-sus {
+    width: 45px;
+    height: 45px;
+    font-size: 16px;
+  }
+
+  .text-sus {
+    height: 45px;
+    font-size: 11px;
+    padding: 0 18px;
+  }
+
+   .sub-label {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  /* Center wrapper small */
+  .center-content {
+    max-width: 200px;
+    margin: 0 auto;
+    text-sus-align: center;
+    transform: scale(0.7);
+  }
+
+  .star-filled {
+  margin-right: 2px;
+  display: inline-block;
+  font-size:8px !important;
+}
+
+
+
+
+  /* Sub title smaller */
+  .sub-label {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  /* Main title proportional small */
+  .main-title {
+    font-size: 10px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+
+  /* Button compact */
+  .drive-btn {
+    transform: scale(0.65);
+    margin-top: 4px;
+  }
+
+  .arrow-sus {
+    width: 38px;
+    height: 38px;
+    font-size: 14px;
+  }
+
+  .text-sus {
+    height: 38px;
+    font-size: 12px;
+    padding: 0 14px;
+    letter-spacing: 0.5px;
+  }
+
+}
+/* CONTENT CARD */
+
+.orbit-contents{
+
+position:absolute;
+
+bottom:-150px;   /* hide below image */
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:260px;
+height: 190px;
+padding:20px;
+background:#000;
+color:#ffffff;
+border-radius:5px;
+
+
+text-sus-align:center;
+
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+opacity:0;        /* hidden */
+
+pointer-events:none;
+
+transition:.35s ease;
+
+}
+
+/* SHOW WHEN CLICK */
+
+.orbit-item.active .orbit-contents{
+
+bottom:-10px;
+
+opacity:1;
+
+pointer-events:auto;
+
+}
+.view-overlay{
+
+position:absolute;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+border-radius:14px;
+
+background:rgba(0,0,0,.55);
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+color:#fdfdfd;
+
+font-weight:700;
+
+opacity:0;
+
+transition:.3s;
+
+}
+
+.orbit-item:hover .view-overlay{
+opacity:1;
+}
+
+/* =========================
+MOBILE VIEW (768px ↓)
+========================= */
+
+@media (max-width:768px){
+
+.orbit-contents{
+
+bottom:-120px;          /* hide distance mobile */
+left:50%;
+
+transform:translateX(-50%);
+
+width:95px;            /* smaller card */
+height:95px;
+
+background:#000 !important;
+color:#ffffff;
+
+border-radius:10px;
+
+padding:7px;
+
+text-sus-align:center;
+
+box-shadow:0 8px 18px rgba(0,0,0,.2);
+
+opacity:0;
+pointer-events:none;
+
+transition:.35s ease;
+
+}
+
+
+
+.orbit-name{
+  font-size:6px !important;
+  
+}
+
+/* show when click */
+
+.orbit-item.active .orbit-contents{
+
+bottom:-6px;
+
+opacity:1;
+
+pointer-events:auto;
+
+}
+
+/* title */
+
+.orbit-name{
+
+font-size:10px;
+
+font-weight:700;
+
+
+
+line-height:1.2;
+
+color:#fff;
+
+}
+
+
+/* description */
+
+.orbit-contents p{
+
+font-size:6px;
+
+
+line-height:1.2;
+
+color:#fffff;
+
+}
+.orbit-contents:hover p{
+  color:#ffffff !important;
+}
+
+/* overlay */
+
+.view-overlay{
+
+border-radius:10px;
+
+font-size:11px;
+
+}
+
+}
+.orbit-wrapper-main {
+  
+  width: 5%;
+  height: 5%;
+  animation: orbitRotation 40s linear infinite;
+  
+  
+}
+.orbit-wrapper-main.pause-orbit {
+  animation-play-state: paused; /* Animation-ai stop pannum */
+}
+
+/* Images thirumba rotate aaga koodathunnu stabilizer-aiyum pause panren */
+.pause-orbit .stabilizer {
+  animation-play-state: paused;
+}
+
+/* Stabilizer animation (Counter-rotation to keep images straight) */
+.stabilizer {
+  animation: stabilizerRotation 40s linear infinite reverse;
+}
+
+@keyframes orbitRotation {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes stabilizerRotation {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.orbit-item:hover .orbit-contents{
+
+bottom:-10px;
+
+opacity:1;
+
+pointer-events:auto;
+
+}
+
+.orbit-item:hover .orbit-img{
+
+transform:scale(0);
+
+}
+/* ORBIT WRAPPER ROTATION */
+
+
+
+/* KEYFRAME */
+
+@keyframes orbitRotate{
+
+from{
+transform: rotate(0deg);
+}
+
+to{
+transform: rotate(360deg);
+}
+
+}
+
+/* HOVER → FULL STOP */
+
+.orbit-wrapper-main:hover,
+.orbit-wrapper-main:hover .orbit-item,
+.orbit-wrapper-main:hover .stabilizer{
+
+animation-play-state: paused !important;
+
+}
+@media (max-width:768px){
+
+/* touch show content */
+
+.orbit-item:active .orbit-contents,
+.orbit-item:focus-within .orbit-contents{
+
+bottom:-10px;
+opacity:1;
+pointer-events:auto;
+
+}
+
+/* image hide */
+
+.orbit-item:active .orbit-img,
+.orbit-item:focus-within .orbit-img{
+
+transform:scale(0);
+
+}
+
+/* stop orbit rotation */
+
+.orbit-wrapper-main:active{
+
+animation-play-state: paused;
+
+}
+
+}
