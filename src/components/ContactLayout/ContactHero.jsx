@@ -15,7 +15,7 @@ const ContactHero = () => {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8 }}
             >
-              <h6 className="text-orange fw-bold tracking-widest mb-3 text-uppercase text-center text-md-start">
+              <h6 className="text-orange fw-bold tracking-widest mb-3 text-uppercase text-center text-md-start ">
                 Direct Engineering Access
               </h6>
               

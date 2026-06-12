@@ -3,18 +3,18 @@ import { motion, AnimatePresence } from 'framer-motion';
 import './css/GalleryCategories.css';
 
 // Asset Imports
-import hd2 from '../../assets/im1.jpg';
-import hd3 from '../../assets/im2.jpg';
-import hd1 from '../../assets/im3.jpg';
-import spec1 from '../../assets/im4.jpg';
-import spec2 from '../../assets/im5.jpg';
-import spec3 from '../../assets/im6.jpg';
-import fab1 from '../../assets/im7.jpg';
-import fab2 from '../../assets/im8.jpg';
-import fab3 from '../../assets/im9.jpg';
-import rd1 from '../../assets/im10.jpg';
-import rd2 from '../../assets/im11.jpg';
-import rd3 from '../../assets/im12.jpg';
+import hd2 from '../../assets/im1.webp';
+import hd3 from '../../assets/im2.webp';
+import hd1 from '../../assets/im3.webp';
+import spec1 from '../../assets/im4.webp';
+import spec2 from '../../assets/im5.webp';
+import spec3 from '../../assets/im6.webp';
+import fab1 from '../../assets/im7.webp';
+import fab2 from '../../assets/im8.webp';
+import fab3 from '../../assets/im9.webp';
+import rd1 from '../../assets/im10.webp';
+import rd2 from '../../assets/im11.webp';
+import rd3 from '../../assets/im12.webp';
 
 
 export const galleryItems = [

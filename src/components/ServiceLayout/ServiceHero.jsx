@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 // --- STEP 1: IMPORT THE IMAGE FROM ASSETS ---
-import serviceBg from '../../assets/serviceHero.png'; 
+import serviceBg from '../../assets/serviceHero.webp'; 
 import './css/ServiceHero.css';
 import {Link} from "react-router-dom"
 
@@ -29,9 +29,9 @@ const ServiceHero = () => {
           transition={{ duration: 1.2, ease: "easeOut" }}
         >
           {/* Main Typography */}
-          <h1 className="service-main-title text-white text-uppercase m-0">
-            Engineering Precision. <br />
-            <span className="text-orange">Crafting Performance.</span>
+          <h1 className="service-main-title text-white text-uppercase mt-5 pt-5">
+            Engineering Precision <br />
+            <span className="text-orange">Crafting Performance</span>
           </h1>
 
           {/* Subtext */}

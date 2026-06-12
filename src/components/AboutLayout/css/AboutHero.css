@@ -6,6 +6,7 @@
   line-height: 0.85;
   letter-spacing: -0.05em; /* This "tightens" the letters like the image */
   font-family: 'Inter', sans-serif; /* Use a thick sans-serif font */
+  text-shadow: 3px 3px 10px rgba(0, 0, 0, 1);
 }
 
 .subtitle-text {
@@ -18,7 +19,16 @@
 .main-titles {
   text-shadow: 0px 10px 30px rgba(0, 0, 0, 0.5);
 }
-
+@media(max-width:1400px){
+  .main-titles{
+    font-size:9vw;
+  }
+}
+@media(max-width:1200px){
+  .main-titles{
+    font-size:8vw;
+  }
+}
 @media(max-width:420px){
   .main-titles{
     font-size:9vw;

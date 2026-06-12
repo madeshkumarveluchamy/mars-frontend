@@ -4,10 +4,10 @@ import "./css/AboutCertificates.css"
 
 const CertificationSection = () => {
   const certifications = [
-    { name: "ISO 9001", img: "path_to_iso.png" },
-    { name: "OSHA CC", img: "path_to_osha.png" },
-    { name: "DOT COMP", img: "path_to_dot.png" },
-    { name: "SAE INT", img: "path_to_sae.png" }
+    { name: "ISO 9001", img: "path_to_iso.webp" },
+    { name: "OSHA CC", img: "path_to_osha.webp" },
+    { name: "DOT COMP", img: "path_to_dot.webp" },
+    { name: "SAE INT", img: "path_to_sae.webp" }
   ];
 
   return (
@@ -18,7 +18,7 @@ const CertificationSection = () => {
         <motion.p 
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
-          className="cert-subtitle text-uppercase mb-5"
+          className="cert-subtitle text-uppercase mb-5 mainsub"
         >
           Global Certifications & Standards
         </motion.p>
@@ -33,7 +33,7 @@ const CertificationSection = () => {
                 transition={{ duration: 0.3 }}
               >
                 {/* Use <img> if you have logos, otherwise <span> for text */}
-                <span className="cert-text text-uppercase">{cert.name}</span>
+                <span className="cert-text text-uppercase maindes">{cert.name}</span>
               </motion.div>
             </div>
           ))}

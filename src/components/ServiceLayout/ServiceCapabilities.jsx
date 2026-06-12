@@ -1,8 +1,8 @@
 import React from 'react';
 import './css/ServiceCapabilities.css';
-import capabilities1 from "../../assets/capabilities1.png";
-import capabilities2 from "../../assets/capabilities2.png"
-import capabilities3 from "../../assets/capabilities3.png"
+import capabilities1 from "../../assets/capabilities1.webp";
+import capabilities2 from "../../assets/capabilities2.webp"
+import capabilities3 from "../../assets/capabilities3.webp"
 // Import your orange SVGs here
 // import techIcon from '../assets/gear-icon.svg';
 

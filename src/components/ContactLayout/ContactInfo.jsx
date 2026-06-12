@@ -1,9 +1,9 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import "./css/ContactInfo.css";
-import contacticon1 from "../../assets/contacticon1.png";
-import contacticon2 from "../../assets/contacticon2.png"
-import contacticon3 from "../../assets/contacticon3.png"
+import contacticon1 from "../../assets/contacticon1.webp";
+import contacticon2 from "../../assets/contacticon2.webp"
+import contacticon3 from "../../assets/contacticon3.webp"
 
 // Example import (uncomment when you have your icons)
 // import factoryIcon from '../assets/factory.svg';
@@ -19,7 +19,7 @@ const ContactInfo = () => {
       details: "88 Forge District, Industrial Zone 4 Detroit, MI 48201, USA",
       linkText: "VIEW ON MAP",
       linkSymbol: "↗"
-    },
+    },  
     {
       title: "TECHNICAL",
       subtitle: "SALES",
@@ -40,7 +40,7 @@ const ContactInfo = () => {
 
   return (
     <section className="bg-white border-top border-bottom" data-bg="white">
-      <div className="container py-5">
+      <div className="container">
         <div className="row ">
           {infoData.map((item, index) => (
             <div key={index} className="col-md-4 contact-info-col">
@@ -56,15 +56,15 @@ const ContactInfo = () => {
                   <img src={item.iconImg} alt={item.title} className="contact-icon-img" />
                 </div>
                 
-                <h3 className="contact-info-title text-uppercase mb-3">
+                <h3 className="contact-info-title text-uppercase  text-center text-md-start maintit">
                   {item.title} <br /> {item.subtitle}
                 </h3>
-                <p className="contact-info-details mb-4">
+                <p className="contact-info-details  text-center text-md-start maindes">
                   {item.details}
                 </p>
-                <div className="mt-auto">
-                  <a href="#" className="contact-info-link text-uppercase fw-bold">
-                    {item.linkText} <span className="ms-1">{item.linkSymbol}</span>
+                <div className="mt-5">
+                  <a href="#" className="contact-info-link text-uppercase fw-bold  text-center text-md-start maindes">
+                    {item.linkText} <span className="ms-1 ">{item.linkSymbol}</span>
                   </a>
                 </div>
               </motion.div>

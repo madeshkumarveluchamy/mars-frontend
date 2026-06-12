@@ -112,6 +112,9 @@
     text-transform: uppercase;
 }
 
+.leadership-main-title{
+    max-width:500px;
+}
 .card-mini-title {
     font-size: 13px;
     font-weight: 900;
@@ -132,11 +135,22 @@
         border-bottom: 1px solid #eeeeee;
     }
      .leadership-main-title{
-        width:300px !important;
+        width:500px !important;
     }
 }
 @media (max-width:425px){
     .leadership-main-title{
         width:300px !important;
     }
+    .leadership-card { 
+    padding: 15px 15px; 
+    border-right: 1px solid #eeeeee; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: space-between; 
+    min-height: 200px; 
+    transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+  
+}
+
 }

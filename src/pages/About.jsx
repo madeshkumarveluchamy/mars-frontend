@@ -8,6 +8,7 @@ import AboutCertificates from '../components/AboutLayout/AboutCertificates'
 import AboutTeam from '../components/AboutLayout/AboutTeam'
 import Footer from "../components/common/Footer"
 import CTASection from '../components/AboutLayout/CTASection'
+import ScrollToTop from './ScrollToTop'
 
 const About = () => {
   return (

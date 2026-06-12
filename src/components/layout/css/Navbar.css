@@ -10,8 +10,7 @@
 .blog .text{
    font-family: 'Bank Gothic Light', sans-serif !important;
     text-transform: uppercase;
-    font-size:9px 
-
+    font-size:8px 
 }
 
 .nav-item {
@@ -36,11 +35,9 @@
     z-index: 999;
     border-radius:4px;
     top:35%;
-    
 }
 
 .blog:hover{
-
   transform:scale(1.1);
 }
 
@@ -87,13 +84,17 @@
     transition:all 0.8s !important;
 }
 
-
-
+@media(max-width:2560px){
+  .blog {
+        top:8%;
+        right:5%;
+    }
+}
 
 @media (max-width: 1440px) {
     .blog {
-        top:30%;
-        width: 200px !important; /* Smallest screens-kku button size kuraiyum */
+        top:8%;
+        width: 200px !important; 
         height: 50px;
         right:5%;
     }
@@ -105,7 +106,7 @@
         padding-left: 35px;
     }
     .blog:hover .arrow {
-        transform: translateX(370%); /* 170px - 42px */
+        transform: translateX(370%); 
     }
     .blog:hover .text {
         transform: translateX(-35px);
@@ -114,9 +115,9 @@
 
 @media (max-width: 1200px) {
     .blog {
-        top:80%;
+        top:150%;
         right:3%;
-        width: 180px; /* Smallest screens-kku button size kuraiyum */
+        width: 180px; 
         height: 4vh;
     }
     .blog .arrow {
@@ -127,7 +128,7 @@
         padding-left:50px !important;
     }
     .blog:hover .arrow {
-        transform: translateX(370%); /* 170px - 42px */
+        transform: translateX(370%); 
     }
     .blog:hover .text {
         transform: translateX(-35px);
@@ -135,9 +136,9 @@
 } 
 @media (max-width: 1024px) {
     .blog {
-        top:100%;
+        top:150%;
         right:3%;
-        width: 200px !important; /* Smallest screens-kku button size kuraiyum */
+        width: 200px !important; 
         height: 5vh;
     }
     .blog .arrow {
@@ -148,7 +149,7 @@
         padding-left: 28px;
     }
     .blog:hover .arrow {
-        transform: translateX(380%); /* 170px - 42px */
+        transform: translateX(380%); 
     }
     .blog:hover .text {
         transform: translateX(-35px);
@@ -159,7 +160,7 @@
   .blog {
         top:100%;
         right:3% !important;
-        width: 200px !important ; /* Smallest screens-kku button size kuraiyum */
+        width: 200px !important ; 
         height: 5vh;
     }
     .blog .arrow {
@@ -170,7 +171,7 @@
         padding-left: 35px;
     }
     .blog:hover .arrow {
-        transform: translateX(380%); /* 170px - 42px */
+        transform: translateX(380%); 
     }
     .blog:hover .text {
         transform: translateX(-35px);
@@ -179,7 +180,7 @@
 /* Mobile Responsiveness (For Phone Screens) */
 @media (max-width: 576px) {
     .blog {
-        width: 150px !important; /* Smallest screens-kku button size kuraiyum */
+        width: 150px !important; 
         height: 5vh;
         top:58%;
     }
@@ -190,22 +191,18 @@
         font-size: 4px;
     }
     .blog:hover .arrow {
-        transform: translateX(119px); /* 170px - 42px */
+        transform: translateX(119px); 
     }
     .blog:hover .text {
         transform: translateX(-35px);
     }
 }
 
-
-
 /* --- NECESSARY PERFORMANCE ADDITIONS --- */
 /* --- 1. DEFAULT STATE (Top of page) --- */
 /* --- PERFORMANCE OPTIMIZATIONS --- */
 .nav-white-container, .nav-item, .mars-navbar-main, .is-scrolled .nav-links-list .blog{
-  /* GPU acceleration hint */
   will-change: transform, background-color, opacity;
-  /* Specific transitions instead of 'all' to prevent lag */
   transition: 
     transform 0.8s cubic-bezier(0.4, 0, 0.2, 1),
     background-color 0.8s ease,
@@ -213,10 +210,6 @@
     padding 0.8s ease,
     border-radius 0.8s ease !important;
 }
-
-/* --- YOUR ORIGINAL DESIGN START --- */
-
-
 
 /* Layout Base */
 .mars-navbar-main {
@@ -252,7 +245,7 @@
   border-radius: 12px;
   display: flex;
   align-items: center;
-  padding: 0 30px;
+  padding: 0 10px;
   box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
   flex: 0 1 auto;
   z-index: 1500;
@@ -272,7 +265,7 @@
 .logo-main-img { height: 180px; width: auto; }
 .nav-item {
   text-decoration: none;
-  font-size: 30px;
+  font-size: 29px; 
   font-weight: 900;
   color: #000;
 }
@@ -282,13 +275,10 @@
 
 .is-scrolled .nav-item { color: #fff; }
 
-/* ... Rest of your original Media Queries (1440px, 1024px, 560px) ... */
-/* NOTE: Apply the same 'is-scrolled' logic and width changes to them */
-
 @media(min-width:2560px){
 .nav-item {
   color: black !important;
-  font-size:16px !important;
+  font-size: 15px !important; 
 }
 .logo-main-img {
   filter: none !important;
@@ -304,12 +294,12 @@
   height: 80px !important;
   border-radius: 10px;
   padding: 0 50px;
-
   margin-left: auto;
   margin-right: auto;
 }
 .is-scrolled .theme-white-nav .nav-item {
   color: white !important;
+
 }
 
 /* Scrolled + White BG Section = Black Capsule */
@@ -356,7 +346,6 @@
 .nav-flex-wrapper {
   width: 95%;
   display: flex;
-  height: 100%;
   margin: 10px !important;
   align-items: center;
   justify-content: space-between;
@@ -369,11 +358,11 @@
   border-radius: 12px;
   display: flex;
   align-items: center;
-  padding: 0 30px;
+  padding: 0 10px;
   box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
   transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
   flex: 0 1 auto;
-  margin-right: auto; /* Pushes external button to the right */
+  margin-right: auto; 
 }
 
 /* SCROLLED BLACK CAPSULE (Image 2 Look) */
@@ -420,7 +409,7 @@
 
 .nav-item {
   text-decoration: none;
-  font-size: 30px;
+  font-size: 29px; 
   font-weight: 900;
   color: #000;
   letter-spacing: 0.5px;
@@ -429,7 +418,6 @@
 .is-scrolled .nav-item {
   color: #fff;
 }
-
 
 /* EXTERNAL BUTTON STYLE */
 .build-action-btn {
@@ -467,7 +455,6 @@
   height: 80px !important;
   border-radius: 10px;
   padding: 0 50px;
-
   margin-left: auto;
   margin-right: auto;
 }
@@ -502,8 +489,6 @@
 }
 }
 
-/* --- NECESSARY PERFORMANCE ADDITIONS --- */
-/* --- 1. DEFAULT STATE (Top of page) --- */
 @media(max-width:2560px){
 
 .nav-white-container {
@@ -513,7 +498,7 @@
 }
 .nav-item {
   color: black !important;
-  font-size:16px !important;
+  font-size: 17px !important; 
 }
 .logo-main-img {
   filter: none !important;
@@ -529,13 +514,12 @@
   height: 80px !important;
   border-radius: 10px;
   padding: 0 50px;
-
   margin-left: auto;
   margin-right: auto;
 }
 .is-scrolled.theme-white-nav .nav-item {
   color: white !important;
-  font-size:16px;
+  font-size: 14px; 
 }
 
 /* Scrolled + White BG Section = Black Capsule */
@@ -551,7 +535,7 @@
 }
 .is-scrolled.theme-black-nav .nav-item {
   color: black !important;
-
+  font-size: 14px;
 }
 
 /* Smooth transition force */
@@ -584,7 +568,7 @@
   width: 100%;
   max-width: 2560px;
   display: flex;
- 
+  height:150px;
   margin: 10px !important;
   align-items: center;
   justify-content: space-between;
@@ -598,16 +582,16 @@
   border-radius: 12px;
   display: flex;
   align-items: center;
-  padding: 0 30px;
+  padding: 0 10px;
   box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
   transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
   flex: 0 1 auto;
-  margin-right: auto; /* Pushes external button to the right */
+  margin-right: auto; 
 }
 
 .nav-item {
   text-decoration: none;
-  font-size: 14px;
+  font-size: 13px; 
   font-weight: 900;
   color: #000;
   letter-spacing: 0.5px;
@@ -616,7 +600,7 @@
 /* SCROLLED BLACK CAPSULE (Image 2 Look) */
 .is-scrolled .nav-white-container {
   background: black !important;
-  width: 60% !important;
+  width: 70% !important;
   flex: 0 0 auto;
   height: 150px !important;
   border-radius: 10px;
@@ -642,7 +626,6 @@
   display: flex;
   justify-content: center;
 }
-
 /* Item Styling */
 .logo-main-img {
   height: auto !important;
@@ -653,9 +636,6 @@
   gap: 30px;
   flex: flex-wrap;
 }
-
-
-
 .is-scrolled .nav-item {
   color: #fff;
 }
@@ -695,14 +675,14 @@
 }
 }
 
-@media (max-width: 1440px) {
+@media(max-width: 1440px) {
   .external-button-box {
     height:85px !important;
   }
   .nav-flex-wrapper {
   width: 100% !important;
   display: flex;
-  height: 150px !important;
+  height: 140px !important;
   padding-bottom: 10px !important;
   align-items: center;
   justify-content: space-around !important;
@@ -722,10 +702,7 @@
 }
 
   .nav-item {
-    font-size: 14px !important;
-  }
-  .is-scrolled .nav-item{
-    font-size:13px !important;
+    font-size: 15px !important; 
   }
 
   .mars-navbar-main {
@@ -751,8 +728,9 @@
 
   .is-scrolled .theme-white-nav .nav-item {
     color: white !important;
+    font-size:10px !important; 
   }
-
+  
   /* Scrolled + White BG Section = Black Capsule */
   .is-scrolled  .theme-black-nav .nav-white-container {
     background: white !important;
@@ -766,6 +744,7 @@
   }
   .is-scrolled .theme-black-nav .nav-item {
     color: black !important;
+    font-size:10px !important;
   }
 
   .nav-white-container {
@@ -782,7 +761,7 @@
   /* SCROLLED BLACK CAPSULE (Image 2 Look) */
   .is-scrolled .nav-white-container {
     background: black !important;
-    width: 100%;
+    width: 95% !important;
     flex: 0 0 auto;
     height: 60px !important;
     border-radius: 10px;
@@ -853,7 +832,7 @@
   }
 
   .nav-item{
-    font-size:10px !important;
+    font-size: 11px !important; 
   }
   .mars-navbar-main {
     top: 0;
@@ -894,9 +873,6 @@
     margin-left: auto;
     margin-right: auto;
   }
-  .is-scrolled .nav-item{
-   font-size:8px !important;
-  }
 
   .is-scrolled .line {
     background: white;
@@ -930,7 +906,7 @@
   }
   .is-scrolled .theme-black-nav .nav-item {
     color: black !important;
-    font-size:8px !important;
+    font-size: 7px !important; 
   }
   
 }
@@ -968,7 +944,7 @@
   }
   
   .scrolled .nav-white-container .nav-item{
-    font-size:10px !important;
+    font-size: 9px !important; 
   }
 
   .line {
@@ -978,7 +954,7 @@
     transition: 0.3s;
   }
   .nav-item{
-    font-size: 8px !important;
+    font-size: 11px !important; 
   }
 
   .is-scrolled .line {
@@ -1003,7 +979,7 @@
 
   .is-scrolled .theme-white-nav .nav-item {
     color: white !important;
-    font-size:8px !important;
+    font-size: 7px !important; 
   }
 
   /* Scrolled + White BG Section = Black Capsule */
@@ -1019,34 +995,32 @@
   }
   .is-scrolled .theme-black-nav .nav-item {
     color: black !important;
-    font-size:8px !important;
+    font-size: 7px !important; 
   }
   .nav-logo-area{
     padding:none !important; 
   }
 }
 
-/* --- UPDATED MOBILE DESIGN (560px and below) --- */
+/* --- UPDATED MOBILE DESIGN (578px and below) --- */
 @media (max-width: 578px) {
- 
-
+  
   .mars-navbar-main {
     top: 0;
-    height: auto !important; /* Content-ku etha maari height eduthukum */
+    height: auto !important; 
   }
 
   .nav-flex-wrapper {
     width: 100%;
-    left:10px;
     padding: 0 !important;
-    flex-direction: column !important; /* Stack vertically */
+    flex-direction: column !important; 
     height: auto !important;
     align-items:end !important;
   }
 
   /* Logo Area - Black Background requirement */
   .nav-logo-area {
-    background-color: #0000 !important; /* Pure Black Background */
+    background-color: #0000 !important; 
     width: 100% !important;
     height:100% !important;
     display: flex;
@@ -1055,45 +1029,39 @@
   }
 
   .logo-main-img {
-    height: 60px !important; /* Mobile-la logo size adjust panna */
+    height: 60px !important; 
     width: 140px !important;
     
   }
 
   /* Nav Container and Links */
   .nav-white-container {
-    background: transparent !important; /* Wrapper transparent-a irukatum */
+    /* REMOVED TRANSPARENT OVERRIDES HERE TO FIX THEME INVERSION */
     display: flex;
     flex-direction: column !important; 
     width: 100% !important;
     padding: 0 !important;
     box-shadow: none;
-    background:#0000 !important;
+    margin-left:auto !important;
+    margin-right:auto
   }
   .is-scrolled .nav-white-container {
-    background: transparent !important; /* Wrapper transparent-a irukatum */
+    /* REMOVED TRANSPARENT OVERRIDES HERE TO FIX THEME INVERSION */
     display: flex;
     flex-direction: column !important; 
     width: 100% !important;
     padding:0px!important;
     box-shadow: none;
-    background:#0000 !important;
   }
 
   .is-scrolled .nav-flex-wrapper{
     left:1px;
   }
-      .is-scrolled.theme-white-nav .nav-white-container{
-        background:#0000 !important;
-      
-      }
-      .is-scrolled.theme-black-nav .nav-white-container{
-        background:#0000 !important;
-      }
-    
+
+  /* REMOVED CONFLICTING .is-scrolled.theme-white-nav / theme-black-nav BACKGROUND TRANSPARENT OVERRIDES */
+
       .is-scrolled.theme-white-nav .nav-links-list{
         background:#000 !important;
-        
       }
         .is-scrolled .theme-white-nav .nav-item {
         color: white !important;
@@ -1108,11 +1076,10 @@
   .nav-links-area {
     width: 100% !important;
     margin: 0 !important;
-    
   }
 
   .nav-links-list {
-    background: #ffffff !important; /* Links white background-la keela varum */
+    background: #ffffff !important; 
     display: flex;
     justify-content: space-around !important;
     align-items:center !important;
@@ -1125,7 +1092,7 @@
     border-radius:10px !important;
   }
   .is-scrolled .nav-links-list {
-    background: #000 !important; /* Links white background-la keela varum */
+    background: #000 !important; 
     padding: 10px 10px !important;
     height:100% !important;
     display: flex;
@@ -1135,7 +1102,6 @@
     flex-wrap: wrap;
     width: 100% !important;
     border-radius:10px !important;
-    transition:
   }
   
   .is-scrolled.theme-white-nav .nav-links-list{
@@ -1151,7 +1117,7 @@
 
   .is-scrolled.theme-white-nav .nav-item {
     color: white !important;
-    font-size:7px !important;
+    font-size: 6px !important; 
   }
 
   /* Scrolled + White BG Section = Black Capsule */
@@ -1167,23 +1133,21 @@
   }
   .is-scrolled.theme-black-nav .nav-item {
     color: black !important;
-    font-size:7px !important;
+    font-size: 6px !important; 
   }
 
   .nav-item {
-    font-size: 7px !important; /* Chinna screen-ku etha size */
+    font-size: 8px !important; 
     color: #000 !important;
   }
- 
-
+  
   /* Scrolled State adjustments */
   .is-scrolled .nav-white-container {
     width: 95% !important;
-    background:#0000 !important;
   }
 
   .is-scrolled .nav-logo-area {
-    border-radius: 10px 10px 0 0; /* Scrolled-la irukum pothu round panna */
+    border-radius: 10px 10px 0 0; 
   }
   
   .is-scrolled .nav-links-list {
@@ -1198,14 +1162,14 @@
     flex: 0 0 auto;
     height: 30px !important;
     border-radius: 10px;
-    margin-left: auto;
-    margin-right: auto;
+    margin-left: auto !important;
+    margin-right: auto !important;
     
   }
 
   .is-scrolled.theme-white-nav .nav-item {
     color: white !important;
-    font-size:6px !important;
+    font-size: 5px !important; 
   }
 
   /* Scrolled + White BG Section = Black Capsule */
@@ -1220,10 +1184,192 @@
   }
   .is-scrolled.theme-black-nav .nav-item {
     color: black !important;
-    font-size:6px !important;
+    font-size: 5px !important; 
   }
    .nav-item {
-    font-size: 6px !important; /* Chinna screen-ku etha size */
+    font-size: 7px !important; 
     color: #000 !important;
   }
 }
+
+/* --- HEIGHT REDUCTION (Add this at the very bottom of your CSS file) --- */
+
+.mars-navbar-main {
+    height: 80px !important; 
+}
+
+.nav-flex-wrapper {
+    height: 60px !important; 
+    margin-top:30px !important;
+}
+
+.nav-white-container {
+    height: 80px !important; 
+}
+
+/* Mobile-la height innum kuraiya: */
+@media (max-width: 768px) {
+    .mars-navbar-main {
+        height: 60px !important;
+    }
+    .nav-flex-wrapper {
+        height: 50px !important;
+    }
+}
+
+/* ==========================================================
+   STRICTLY <= 768px : FINAL MOBILE NAVBAR (THEME INVERSION & LOGO)
+   ========================================================== */
+.mobile-menu-btn {
+    display: none;
+}
+.mobile-dropdown-menu {
+    display: none;
+}
+
+
+@media (max-width: 768px) {
+    .desktop-links-only {
+        display: none !important;
+    }
+    
+    /* Smooth color transition for all mobile elements */
+    .nav-white-container,
+    .mobile-menu-btn,
+    .mobile-dropdown-menu,
+    .mobile-nav-link,
+    .mobile-social-links a,
+    .logo-main-img {
+        transition: background-color 0.5s ease, color 0.5s ease, filter 0.5s ease !important;
+    }
+
+    /* Container Default Setup */
+    .nav-white-container, 
+    .is-scrolled .nav-white-container,
+    .is-scrolled.theme-white-nav .nav-white-container,
+    .is-scrolled.theme-black-nav .nav-white-container {
+        display: flex !important;
+        flex-direction: row !important; 
+        justify-content: space-between !important;
+        align-items: center !important;
+        height: 70px !important; 
+        padding: 5px 18px !important;
+       
+        background: #fff !important; /* Default White */
+        width: 90% !important;
+        box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08) !important;
+        position: relative;
+        z-index: 1500;
+    }
+   
+      .is-scrolled .nav-white-container {
+        margin-left: 1px !important;
+        
+    }
+    /* --- EXACT DESKTOP SYNCED THEME INVERSION LOGIC --- */
+    
+    /* 1. Desktop Black Theme (.theme-white-nav) -> Mobile Navbar Black, Text White */
+    
+
+    /* Toggle Button Details */
+    .mobile-menu-btn {
+        display: flex !important;
+        align-items: center;
+        margin-left: auto !important; 
+        cursor: pointer;
+        color: #000;
+        z-index: 1600; 
+    }
+
+    .nav-logo-area {
+        width: auto !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        margin: 0 !important;
+        background: transparent !important;
+    }
+
+    .logo-main-img {
+        height: 60px !important;
+        width: auto !important;
+    }
+
+    /* -------------------------------------------
+       MOBILE DROPDOWN MENU STYLING 
+       ------------------------------------------- */
+    .mobile-dropdown-menu {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 80px; 
+        left: 3%;
+        width: 90%;
+        height : 70vh !important; 
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        padding: 10px 0;
+        z-index: 1400; 
+        overflow: hidden;
+    }
+
+    .mobile-nav-link {
+        text-decoration: none;
+        font-family: 'Bank Gothic Light', sans-serif !important;
+        color: #000;
+        font-weight: 800;
+        font-size: 20px;
+        padding-top:5vh;
+        padding-bottom:3vh;
+        text-align: center;
+        border-bottom: 1px solid #f0f0f0;
+        letter-spacing: 1px;
+    }
+
+    .mobile-nav-link:last-child {
+        border-bottom: none;
+    }
+
+    .mobile-nav-link:hover {
+        color: #e67e22 !important; 
+    }
+
+    /* -------------------------------------------
+       SOCIAL MEDIA ICONS STYLING 
+       ------------------------------------------- */
+    .mobile-social-links a {
+        color: #000;
+        transition: transform 0.3s ease, color 0.3s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .mobile-social-links a:hover {
+        color: #e67e22 !important;
+        transform: scale(1.1); 
+    }
+
+    .is-scrolled.theme-white-nav .mobile-social-links a:hover,
+    .is-scrolled.theme-black-nav .mobile-social-links a:hover {
+        color: #e67e22 !important;
+    }
+}
+@media (max-width:569px){
+ .nav-white-container, 
+    .is-scrolled .nav-white-container,
+    .is-scrolled.theme-white-nav .nav-white-container,
+    .is-scrolled.theme-black-nav .nav-white-container {
+   
+         
+        margin-right: 7% !important;
+        
+    }
+  }
+@media(min-width:770px) and (max-width:1000px){
+  .is-scrolled .nav-white-container{
+    width:90% !important
+  }
+}
+

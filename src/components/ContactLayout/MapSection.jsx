@@ -5,9 +5,9 @@ const MapSection = () => {
   return (
     <section className="map-section-wrapper">
       <div className="map-container">
-        <div className="map-info">
-          <h2 className="info-title">Global Headquarters</h2>
-          <p className="map-text">MARS Automotive Designers, Industrial Zone, Coimbatore</p>
+        <div className="map-info"> 
+          <h2 className="info-title maintit">Global Headquarters</h2>
+          <p className="map-text mainsub">MARS Automotive Designers, Industrial Zone, Coimbatore</p>
         </div>
         <div className="map-frame">
           <iframe 

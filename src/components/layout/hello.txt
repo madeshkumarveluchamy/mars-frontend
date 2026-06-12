@@ -10,7 +10,21 @@
 
 
 
-
+ { 
+      title: "VISION", 
+      desc: "WE DON'T JUST BUILD VEHICLES; WE ENGINEER ASSETS. OUR PHILOSOPHY IS ROOTED IN THE UNCOMPROMISING STRENGTH OF STEEL AND THE PRECISION OF MODERN ROBOTICS.",
+      image: visionImg
+    },
+    { 
+      title: "MISSION", 
+      desc: "To redefine industrial mobility through rigorous fabrication standards and modular design architecture that withstands the harshest environments on Earth.",
+      image: missionImg
+    },
+    { 
+      title: "OUR VALUES", 
+      desc: "Structural integrity, absolute transparency in technical specs, and a relentless pursuit of engineering perfection without aesthetic compromise.",
+      image: valuesImg
+    }
 
 
 

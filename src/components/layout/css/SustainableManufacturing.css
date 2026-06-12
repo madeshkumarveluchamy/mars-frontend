@@ -15,7 +15,9 @@
     border-radius:5px;
     z-index: 5;
 }
+
 .star-filled {
+  color: #FFD700 !important; /* இதுதான் தங்க நிறம் */
   margin-right: 2px;
   display: inline-block;
 }
@@ -148,7 +150,7 @@
   /* Images cut aagaama irukka overflow visible veikanum */
   overflow: hidden; 
   position: relative;
-  padding: 150px 0;
+  padding: 90px 0;
 }
 
 .orbital-container {
@@ -438,7 +440,7 @@ color:#fffff;
 @media (max-width: 768px) {
 
   .sustainable-section {
-    padding: 100px 20px;
+    padding: 20px 20px;
     min-height: auto;
   }
 
@@ -577,9 +579,13 @@ transform:translateX(-50%);
 width:260px;
 height: 190px;
 padding:20px;
-background:#000;
+background: rgba(0, 0, 0, 0.3) !important;
+backdrop-filter: blur(10px);
+border: 1px solid rgba(255, 255, 255, 0.1);
 color:#ffffff;
 border-radius:5px;
+
+
 
 
 text-sus-align:center;
@@ -837,4 +843,189 @@ animation-play-state: paused;
 
 }
 
+}
+
+/* Star rating-ஐ தங்க நிறத்தில் மாற்ற */
+.star-rating {
+    color: #FFD700 !important; /* இதுதான் தங்க நிறம் */
+    text-shadow: 0 0 5px rgba(255, 215, 0, 0.5); /* சற்று ஒளிரும் தன்மை */
+    font-size: 16px; /* உங்கள் தேவைக்கேற்ப இதை மாற்றிக்கொள்ளலாம் */
+}
+
+/* ஒருவேளை நீங்கள் தனித்தனியாக ஸ்டார்களை ஸ்பான் (span) வைத்து பயன்படுத்தினால் */
+.star-filled {
+    color: #FFD700 !important;
+    display: inline-block;
+    margin-right: 2px;
+}
+
+@media (max-width: 768px) {
+  .orbit-contents {
+    width: 110px !important;    /* பெட்டியின் அகலத்தை சற்று கூட்டினால் டெக்ஸ்ட் உள்ளே அடங்கும் */
+    height: auto !important;    /* உயரத்தை ஆட்டோ கொடுத்தால் டெக்ஸ்ட் அளவுக்கு ஏற்ப மாறும் */
+    padding: 8px !important;
+    bottom: -80px;              /* பெட்டி இமேஜுக்கு அருகில் இருக்க */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .orbit-name {
+    font-size: 10px !important;
+    margin-bottom: 4px;
+    line-height: 1;
+  }
+
+  .orbit-contents p {
+    font-size: 7px !important;  /* டெக்ஸ்ட் அளவு சிறியதாக மாற்றப்பட்டுள்ளது */
+    line-height: 1.1;
+    text-align: center;
+    margin: 0;
+  }
+
+  .star-rating {
+    font-size: 8px !important; /* நட்சத்திரங்களை சிறியதாக மாற்ற */
+    margin: 2px 0 !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .orbit-contents {
+    /* Transparent Glass Effect */
+    background: rgba(255, 255, 255, 0.1) !important; 
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    
+    /* அளவு மற்றும் வடிவம் */
+    width: 110px !important;
+    height: auto !important;
+    padding: 6px !important;
+    border-radius: 8px;
+    
+    /* அலைன்மென்ட் */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    bottom: -80px; 
+  }
+
+  .orbit-name {
+    font-size: 13px !important;       /* பெயர் சிறியதாக */
+    font-weight: normal !important;  /* Bold நீக்கப்பட்டுள்ளது */
+    color: #fff !important;
+    margin: 3px 0 !important;
+    line-height: 1;
+  }
+
+  .orbit-contents p {
+    font-size: 7px !important;       /* விவரம் சிறியதாக */
+    font-weight: normal !important;  /* Bold நீக்கப்பட்டுள்ளது */
+    color: #fff !important;
+    line-height: 1.1;
+    margin: 2px 0 !important;
+    text-align: center;
+  }
+
+  .star-rating {
+    font-size: 7px !important;       /* நட்சத்திரங்கள் சிறியதாக */
+    margin: 2px 0 !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .orbit-contents {
+    width: 220px !important;
+    height: auto !important;
+    padding: 15px !important;
+    bottom: -120px;
+  }
+  .orbit-name {
+    font-size: 16px !important;
+  }
+  .orbit-contents p {
+    font-size: 11px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .orbit-contents {
+    /* Transparent Background */
+    background: rgba(255, 255, 255, 0.1) !important; 
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    
+    /* Layout */
+    width: 110px !important;
+    height: auto !important;
+    padding: 6px !important;
+    bottom: -80px;
+    border-radius: 8px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .orbit-name {
+    font-size: 9px !important;       
+    font-weight: normal !important;  /* Bold நீக்கப்பட்டது */
+    margin: 2px 0 !important;
+  }
+
+  .orbit-contents p {
+    font-size: 6px !important;       
+    font-weight: normal !important;  /* Bold நீக்கப்பட்டது */
+    margin: 2px 0 !important;
+    text-align: center;
+  }
+
+  .star-rating {
+    font-size: 7px !important;       
+    margin: 2px 0 !important;
+    color: #FFD700 !important;       /* Gold Color */
+  }
+}
+
+@media (max-width: 768px) {
+  .orbit-contents {
+    /* Transparent Background */
+    background: rgba(255, 255, 255, 0.1) !important; 
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    
+    /* Layout */
+    width: 110px !important;
+    height: auto !important;
+    padding: 6px !important;
+    bottom: -80px;
+    border-radius: 8px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .orbit-name {
+    font-size: 10px !important;       
+    font-weight: normal !important;  /* Bold நீக்கப்பட்டது */
+    margin: 2px 0 !important;
+  }
+
+  .orbit-contents p {
+    font-size: 6px !important;       
+    font-weight: normal !important;  /* Bold நீக்கப்பட்டது */
+    margin: 2px 0 !important;
+    text-align: center;
+  }
+
+  .star-rating {
+    font-size: 7px !important;       
+    margin: 2px 0 !important;
+    color: #FFD700 !important;       /* Gold Color */
+  }
 }

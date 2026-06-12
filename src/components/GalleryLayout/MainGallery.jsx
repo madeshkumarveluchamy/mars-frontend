@@ -4,9 +4,9 @@ import { motion } from 'framer-motion';
 import "./css/MainGallery.css";
 
 
-import img1 from "../../assets/alloy.jpg"; 
-import img2 from "../../assets/servicebuilds2.png"; 
-import img3 from "../../assets/checks.jpg"; 
+import img1 from "../../assets/alloy.webp"; 
+import img2 from "../../assets/servicebuilds2.webp"; 
+import img3 from "../../assets/checks.webp"; 
 
 
 const MainGallery = () => {

@@ -1,7 +1,7 @@
 import React, { useState, useRef } from 'react';
 import './css/TheRevolution.css';
-import stockImg from '../../assets/new tractor.png'; // Your tractor image
-import marsImg from '../../assets/old tractor.png';    // Your orange truck image
+import stockImg from '../../assets/new tractor.webp'; // Your tractor image
+import marsImg from '../../assets/old tractor.webp';    // Your orange truck image
 
 
 

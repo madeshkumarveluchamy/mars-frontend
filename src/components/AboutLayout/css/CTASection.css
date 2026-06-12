@@ -3,7 +3,7 @@
   font-size: clamp(2.5rem, 8vw, 5.5rem); /* Responsive huge text */
   line-height: 0.9;
   color: #1a1a1a;
-  letter-spacing: -2px;
+  letter-spacing: px;
 }
 
 /* Orange Button Styling */

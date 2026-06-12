@@ -60,19 +60,19 @@ const AboutCounter = () => {
   return (
     <section className="about-counter-section" data-bg="black">
       <div className="container-xxl">
-        <div className=" mt-5 pt-5 border-top">
-          <div className="text-center mb-5">
-            <h2 className="leadership-main-title">
+        <div className=" pt-3 border-top">
+          <div className="text-center d-flex justify-content-center mb-5">
+            <h2 className="leadership-main-title text-center text-black maintit">
              Numbers that prove our leadership in heavy vehicle body manufacturing and industrial fabrication solutions.
             </h2>
           </div>
 
-          <div className="row g-0 leadership-grid " style={{width:"100% !important  "}}>
+          <div className="row leadership-grid " style={{width:"100% !important  "}}>
             {leadershipData.map((item, index) => (
               <div key={index} className="col-lg-3 col-md-6 leadership-card">
                 <div className="card-content-wrapper text-center text-lg-start">
-                  <h6 className="card-mini-title">{item.title}</h6>
-                  <p className="card-desc-text">{item.desc}</p>
+                  <h6 className="card-mini-title text-black mainsub">{item.title}</h6>
+                  <p className="card-desc-text maindes">{item.desc}</p>
                   
                   {/* HORIZONTAL ALIGNMENT FORCE */}
                   <h1 className="card-big-number d-flex justify-content-center justify-content-lg-start">

@@ -1,12 +1,12 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import "./css/ServiceTypes.css";
-import servicebuilds1 from "../../assets/servicebuilds1.png";
-import servicebuilds2 from "../../assets/servicebuilds2.png"
-import servicebuilds3 from "../../assets/servicebuilds3.png"
-import servicebuilds4 from "../../assets/servicebuilds4.png"
-import servicebuilds5 from "../../assets/servicebuilds5.png"
-import servicebuilds6 from "../../assets/servicebuilds6.png"
+import servicebuilds1 from "../../assets/servicebuilds1.webp";
+import servicebuilds2 from "../../assets/servicebuilds2.webp"
+import servicebuilds3 from "../../assets/servicebuilds3.webp"
+import servicebuilds4 from "../../assets/servicebuilds4.webp"
+import servicebuilds5 from "../../assets/servicebuilds5.webp"
+import servicebuilds6 from "../../assets/servicebuilds6.webp"
 
 const ServiceTypes = () => {
   const projects = [

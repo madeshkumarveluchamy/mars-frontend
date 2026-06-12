@@ -1,9 +1,9 @@
 import React from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation } from 'swiper/modules';
-import brighttruckbackground from "../../assets/brighttruckbackground.png"
-import heropagetruck from "../../assets/heropagetruck.png"
-import proffesionalwelder from "../../assets/proffesionalwelder.png"
+import brighttruckbackground from "../../assets/brighttruckbackground.webp"
+import heropagetruck from "../../assets/heropagetruck.webp"
+import proffesionalwelder from "../../assets/proffesionalwelder.webp"
 
 // Swiper Essential Styles
 import 'swiper/css';
@@ -27,12 +27,12 @@ const WorkInGallery = () => {
   ];
 
   return (
-    <section className="gallery-section py-5 bg-white" data-bg="black">
+    <section className="gallery-section pt-5 bg-white" data-bg="black">
       <div className="container-fluid px-md-5">
         
         {/* Section Title */}
-        <div className="text-center mb-5">
-          <h2 className="gallery-main-titles">
+        <div className="text-center mb-2 mb-md-5">
+          <h2 className="gallery-main-titles maintit">
             OUR WORK IN ACTION <br /> GALLERY
           </h2>
         </div>
@@ -64,9 +64,9 @@ const WorkInGallery = () => {
               </Swiper>
 
               {/* Bottom Description Area */}
-          <div className="row mt-5 d-flex flex-column w-100 align-items-start">
+          <div className="row  d-flex flex-column w-100 align-items-start">
             <div className="col-lg-7">
-              <p className="gallery-desc d-flex justify-content-center justify-content-md-start text-center text-md-start">
+              <p className="gallery-desc d-flex justify-content-center justify-content-md-start text-center text-md-start maindes">
                 Innovation guides us from planning to execution, helping us implement smarter processes, 
                 advanced technology, and sustainable solutions throughout all stages of energy development.
               </p>

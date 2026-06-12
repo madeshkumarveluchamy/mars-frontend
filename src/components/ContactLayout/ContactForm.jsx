@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import "./css/ContactForm.css";
-import contactimg1 from "../../assets/contactpage1.png"
+import contactimg1 from "../../assets/contactpage1.webp"
 import ContactForms from './ContactForms';
 
 const ContactForm = () => {
@@ -27,8 +27,8 @@ const ContactForm = () => {
                 {/* Glassmorphism Text Box */}
                 <div className="glass-info-card p-4">
                   <div className="vertical-orange-line"></div>
-                  <h5 className="fw-bold text-uppercase m-0">Machine Precision</h5>
-                  <p className="small text-secondary mt-2 mb-0">
+                  <h5 className="fw-bold text-uppercase m-0 mainsub">Machine Precision</h5>
+                  <p className="small text-secondary mt-2 mb-0 maindes">
                     Every inquiry is analyzed by our senior architectural engineers before the first rivet is placed.
                   </p>
                 </div>

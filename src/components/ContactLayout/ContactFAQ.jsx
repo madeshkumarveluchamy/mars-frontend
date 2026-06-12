@@ -27,10 +27,10 @@ const FAQSection = () => {
 
   return (
     <section className="faq-sections bg-black text-white py-5" data-bg="black">
-      <div className="container-xxl py-5">
+      <div className="container-xxl py-3">
         {/* Main Title */}
         <div className="text-center mb-5">
-          <h2 className="faq-main-titles">
+          <h2 className="faq-main-titles maintit">
             POWERING DELIVERING RELIABLE <br />
             HEAVY VEHICLE BODY SOLUTIONS <br />
             FOR DIVERSE INDUSTRIES THROUGH <br />
@@ -39,21 +39,21 @@ const FAQSection = () => {
         </div>
 
         {/* FAQ Rows Container */}
-        <div className="faq-list mt-5">
+        <div className="faq-list mt-4">
           {faqs.map((faq, index) => (
-            <div key={index} className="faq-rows py-4 px-3 border-bottom border-secondary">
+            <div key={index} className="faq-rows py-3 px-3 border-bottom border-secondary">
               <div className="row align-items-center text-center text-lg-start py-1 py-lg-2">
                 {/* Number */}
                 <div className="col-md-1">
-                  <span className="faq-numbers fw-bold ">{faq.id}</span>
+                  <span className="faq-numbers fw-bold maindes">{faq.id}</span>
                 </div>
                 {/* Question */}
                 <div className="col-md-5">
-                  <h6 className="faq-questions fw-bold mb-0 text-uppercase">{faq.question}</h6>
+                  <h6 className="faq-questions fw-bold mb-0 text-uppercase mainsub">{faq.question}</h6>
                 </div>
                 {/* Answer */}
                 <div className="col-md-5">
-                  <p className="faq-answers small mb-0">{faq.answer}</p>
+                  <p className="faq-answers small mb-0 maindes">{faq.answer}</p>
                 </div>
                 {/* Arrow Icon */}
                 <div className="col-md-1 text-end">

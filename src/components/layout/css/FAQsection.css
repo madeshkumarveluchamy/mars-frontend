@@ -146,14 +146,14 @@
         width: 42px;
     }
     .blog-swap-FAQ .text {
-        font-size: 9px;
-        padding-left: 35px;
+        font-size: 8px!important;
+        padding-left: 40px!important;
     }
     .blog-swap-FAQ:hover .arrow {
         transform: translateX(128px); /* 170px - 42px */
     }
     .blog-swap-FAQ:hover .text {
-        transform: translateX(-35px);
+        transform: translateX(-40px) !important;
     }
 }
 .still-questions-btn .btn-text {
@@ -168,4 +168,83 @@
     .faq-squestion { margin-bottom: 10px; }
     .faq-sanswer { margin-bottom: 15px; }
     .faq-sarrow { display: none; }
+
+     .blog-swap-FAQ {
+        width: 170px; /* Smallest screens-kku button size kuraiyum */
+        height: 42px;
+    }
+    .blog-swap-FAQ .arrow {
+        width: 42px;
+    }
+    .blog-swap-FAQ .text {
+        font-size: 8px!important;
+        padding-left: 40px!important;
+    }
+    .blog-swap-FAQ:hover .arrow {
+        transform: translateX(128px); /* 170px - 42px */
+    }
+    .blog-swap-FAQ:hover .text {
+        transform: translateX(-40px) !important;
+    }
+}
+
+@media (max-width: 1440px) {
+
+     .blog-swap-FAQ {
+        width: 170px; /* Smallest screens-kku button size kuraiyum */
+        height: 42px;
+    }
+    .blog-swap-FAQ .arrow {
+        width: 42px;
+    }
+    .blog-swap-FAQ .text {
+        font-size: 8px!important;
+        padding-left: 40px!important;
+    }
+    .blog-swap-FAQ:hover .arrow {
+        transform: translateX(128px); /* 170px - 42px */
+    }
+    .blog-swap-FAQ:hover .text {
+        transform: translateX(-40px) !important;
+    }
+}
+@media (max-width: 2560px) {
+
+     .blog-swap-FAQ {
+        width: 230px !important; /* Smallest screens-kku button size kuraiyum */
+        height: 42px;
+    }
+    .blog-swap-FAQ .arrow {
+        width: 42px;
+    }
+    .blog-swap-FAQ .text {
+        font-size: 9px!important;
+        padding-left: 40px!important;
+    }
+    .blog-swap-FAQ:hover .arrow {
+        transform: translateX(180px) !important; /* 170px - 42px */
+    }
+    .blog-swap-FAQ:hover .text {
+        transform: translateX(-40px) !important;
+    }
+}
+@media (min-width: 2560px) {
+
+     .blog-swap-FAQ {
+        width: 230px !important; /* Smallest screens-kku button size kuraiyum */
+        height: 42px;
+    }
+    .blog-swap-FAQ .arrow {
+        width: 42px;
+    }
+    .blog-swap-FAQ .text {
+        font-size: 9px!important;
+        padding-left: 40px!important;
+    }
+    .blog-swap-FAQ:hover .arrow {
+        transform: translateX(180px) !important; /* 170px - 42px */
+    }
+    .blog-swap-FAQ:hover .text {
+        transform: translateX(-40px) !important;
+    }
 }

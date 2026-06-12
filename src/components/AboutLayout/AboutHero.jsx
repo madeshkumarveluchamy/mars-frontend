@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import "./css/AboutHero.css"
 // Import your image at the top
-import heroBg from '../../assets/aboutbackgroundimage.png'; 
+import heroBg from '../../assets/aboutbackgroundimage.webp'; 
 
 
 const AboutHero = () => {

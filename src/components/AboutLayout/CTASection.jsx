@@ -6,7 +6,7 @@ import "./css/CTASection.css"
 const CTASection = () => {
   return (
     <section className="cta-section bg-white py-5">
-      <div className="container py-5 text-center">
+      <div className="container  text-center">
         
         {/* Animated Heading */}
         <motion.h2 

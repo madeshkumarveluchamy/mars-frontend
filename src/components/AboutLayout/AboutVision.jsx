@@ -1,46 +1,74 @@
-import React, { useState } from 'react';
+import React, { useState, useCallback, memo } from 'react';
 import './css/AboutVision.css';
-import data1 from "../../assets/vision.jpg"
-import data2 from "../../assets/mission.jpg"
-import data3 from "../../assets/values.jpg"
+import { Link } from 'react-router-dom';
 
-const Innovation = () => {
-  const [activeIndex, setActiveIndex] = useState(1); 
+// High-speed static imports 
+import visionImg from "../../assets/truck6.webp";
+import missionImg from "../../assets/truck7.webp";
+import valuesImg from "../../assets/truck8.webp";
+
+const AboutVision = () => {
+  const [activeIndex, setActiveIndex] = useState(0);
 
   const innovationData = [
     { 
       title: "VISION", 
-      desc: "WE DON'T JUST BUILD VEHICLES; WE ENGINEER ASSETS. OUR PHILOSOPHY IS ROOTED IN THE UNCOMPROMISING STRENGTH OF STEEL AND THE PRECISION OF MODERN ROBOTICS.",
-      image: data1
+      desc: "we don't just build vehicles; we engineer assets. our philosophy is rooted in the uncompromising strength of steel and the precision of modern robotics.",
+      image: visionImg
     },
     { 
       title: "MISSION", 
       desc: "To redefine industrial mobility through rigorous fabrication standards and modular design architecture that withstands the harshest environments on Earth.",
-      image: data2
+      image: missionImg
     },
     { 
       title: "OUR VALUES", 
-      desc: "Structural integrity, aStructural integrity, absolute transparency in technical specs, and a relentless pursuit of engineering perfection without aesthetic combsolute transparency in technical specs, and a relentless pursuit of engineering perfection without aesthetic compromise.",
-      image: data3
-    },
+      desc: "Structural integrity, absolute transparency in technical specs, and a relentless pursuit of engineering perfection without aesthetic compromise.",
+      image: valuesImg
+    }
   ];
+
+  const handleMouseEnter = useCallback((index) => {
+    if (window.innerWidth > 994) {
+      setActiveIndex(index);
+    }
+  }, []);
+
+  const handleClick = useCallback((index) => {
+    setActiveIndex(index);
+  }, []);
 
   return (
     <section className="innovation-section bg-black text-white" data-bg="white">
+      {/* Visual Memory Pre-load Engine: Instantly caching assets */}
+      <div className="mobile-pre-cache-layer" aria-hidden="true">
+        {innovationData.map((item, idx) => (
+          <img key={`cache-${idx}`} src={item.image} alt="preload" />
+        ))}
+      </div>
+
       <div className="container py-5">
         
-        {/* Top Header Part */}
+        {/* Header Section */}
         <div className="row mb-5">
           <div className="col-12">
             <div className='d-flex flex-column flex-lg-row justify-content-between align-items-start text-center text-lg-start'>
               <div className='col-12 col-lg-5'>
-                <p className="text-orange-small mb-3">VISION & MISSION</p>
+                <p className="text-orange-small mb-3 mainsub">SUSTAINABILITY & INNOVATION</p>
               </div> 
               <div className="d-flex flex-column flex-lg-row col-12 col-lg-7 align-items-start align-items-lg-end text-center text-lg-start">
-                <h2 className="innovation-main-title col-12">
+                <h2 className="innovation-main-title col-12 col-lg-9 maintit">
                   INNOVATING HEAVY VEHICLE MANUFACTURE WITH EFFICIENT PROCESSES, DURABLE MATERIALS, AND FORWARD-THINKING ENGINEERING SOLUTIONS.
                 </h2>
-          
+                
+                <div className='w-100 d-flex justify-content-center justify-content-lg-start text-center text-lg-start'>
+                  <Link to="/service" className="text-decoration-none">
+                    <button className="blog-swap-Innovation col-lg-3 mt-3 mt-lg-0">
+                      <span className="arrow">→</span>
+                      <span className="text">EXPLORE NOW</span>
+                    </button>
+                  </Link>
+                </div>
               </div>
             </div>
           </div>
@@ -48,54 +76,75 @@ const Innovation = () => {
 
         <div className="row mt-4 align-items-start">
           
-          {/* Left Side: DYNAMIC IMAGE (DESKTOP ONLY - Above 991px) */}
-          <div className="col-lg-5 d-none d-lg-block">
-            <div className="innovation-img-frame">
-              <img 
-                src={innovationData[activeIndex].image} 
-                alt={innovationData[activeIndex].title} 
-                className="img-fluid fade-in-image" 
-                key={activeIndex} 
-              />
+          {/* ================= DESKTOP VIEW ONLY (995px and up bounds securely) ================= */}
+          <div className="col-lg-5 d-none d-lg-block desktop-frame-hide">
+            <div className="innovation-img-frame rounded overflow-hidden">
+              <div 
+                className="desktop-image-striper"
+                style={{ transform: `translate3d(0, -${activeIndex * 100}%, 0)` }}
+              >
+                {innovationData.map((item, idx) => (
+                  <img 
+                    key={idx}
+                    src={item.image} 
+                    alt={item.title} 
+                    loading="eager"
+                    decoding="sync"
+                  />
+                ))}
+              </div>
             </div>
           </div>
 
-          {/* Right Side: Interactive List */}
-          <div className="col-lg-7 ps-lg-5">
+          {/* ================= LIST CONTAINER (Adaptive Tablet + Phone Layout) ================= */}
+          <div className="col-lg-7 ps-lg-5 target-list-width">
             <div className="innovation-list-container">
-              {innovationData.map((item, index) => (
-                <div key={index} className="list-item-wrapper">
-                  <div 
-                    className={`innovation-list-item ${activeIndex === index ? 'active-row' : ''}`}
-                    onMouseEnter={() => window.innerWidth > 991 && setActiveIndex(index)}
-                    onClick={() => setActiveIndex(index)}
-                  >
-                    <div className="row align-items-center w-100 g-0">
-                      <div className="col-10 col-md-5">
-                        <h5 className="list-title">{item.title}</h5>
+              {innovationData.map((item, index) => {
+                const isActive = activeIndex === index;
+                return (
+                  <div key={index} className="list-item-wrapper-responsive">
+                    
+                    {/* Interactive List Item Row */}
+                    <div 
+                      className={`innovation-list-item ${isActive ? 'active-row' : ''}`}
+                      onMouseEnter={() => handleMouseEnter(index)}
+                      onClick={() => handleClick(index)}
+                    >
+                      <div className="row align-items-center w-100 g-0">
+                        <div className="col-10 col-md-5">
+                          <h5 className="list-title m-0 mainsub">{item.title}</h5>
+                        </div>
+                        {/* Hidden dynamically on 76 system widths */}
+                        <div className="col-md-6 d-none d-md-block inline-desc-responsive">
+                          <p className="list-desc m-0 maindes">{item.desc}</p>
+                        </div>
+                        <div className="col-2 col-md-1 text-end">
+                          <span className={`list-arrow ${isActive ? 'rotated' : ''}`}>→</span>
+                        </div>
                       </div>
-                      <div className="col-md-6 d-none d-md-block text-center text-lg-start">
-                        <p className="list-desc text-center text-lg-start">{item.desc}</p>
-                      </div>
-                     
                     </div>
-                  </div>
 
-                  {/* MOBILE IMAGE: Active row-ku kela matum varum (Below 991px) */}
-                  {activeIndex === index && (
-                    <div className="mobile-innovation-img d-lg-none">
-                       <p className="list-desc d-block d-md-none px-3 mt-2 text-black text-center text-lg-start">{item.desc}</p>
-                       <div className="px-3 pb-3 imagee">
-                        <img 
-                          src={item.image} 
-                          alt={item.title} 
-                          className="img-fluid rounded shadow" 
-                        />
-                       </div>
+                    {/* ================= HIGH-SPEED DROPDOWN PANEL (768px to 994px Lag Solved) ================= */}
+                    <div className={`mobile-accordion-panel responsive-accordion-show ${isActive ? 'panel-open' : ''}`}>
+                      <div className="mobile-panel-inner">
+                        <p className="list-desc hidden-desc-control px-3 pt-3 text-black text-center">
+                          {item.desc}
+                        </p>
+                        <div className="px-3 pb-3">
+                          <img 
+                            src={item.image} 
+                            alt={item.title} 
+                            className="img-fluid rounded mobile-gpu-img" 
+                            loading="eager"
+                            decoding="sync"
+                          />
+                        </div>
+                      </div>
                     </div>
-                  )}
-                </div>
-              ))}
+
+                  </div>
+                );
+              })}
             </div>
           </div>
 
@@ -105,4 +154,4 @@ const Innovation = () => {
   );
 };
 
-export default Innovation;
+export default memo(AboutVision);

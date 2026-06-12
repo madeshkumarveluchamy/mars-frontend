@@ -1,10 +1,10 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import "./css/AboutTeam.css"
-import data1 from "../../assets/per1.jpg"
-import data2 from "../../assets/per2.jpg"
-import data3 from "../../assets/per3.jpg"
-import data4 from "../../assets/per4.jpg"
+import data1 from "../../assets/per1.webp"
+import data2 from "../../assets/per2.webp"
+import data3 from "../../assets/per3.webp"
+import data4 from "../../assets/per4.webp"
 
 const TeamSection = () => {
   const team = [
@@ -16,11 +16,11 @@ const TeamSection = () => {
 
   return (
     <section className="team-section py-5 bg-white" data-bg="black">
-      <div className="container py-5">
+      <div className="container">
         
         {/* Section Heading */}
         <div className="mb-5">
-          <h2 className="team-main-title text-uppercase">
+          <h2 className="team-main-title text-uppercase text-center maintit">
             The Architects of <br /> Steel & Power
           </h2>
         </div>
@@ -42,8 +42,8 @@ const TeamSection = () => {
                 
                 {/* Member Details */}
                 <div className="member-info text-center text-lg-start">
-                  <h6 className="member-name text-uppercase m-0">{member.name}</h6>
-                  <p className="member-role text-uppercase m-0 mt-1">{member.role}</p>
+                  <h6 className="member-name text-uppercase m-0 mainsub">{member.name}</h6>
+                  <p className="member-role text-uppercase m-0 mt-1 maindes">{member.role}</p>
                 </div>
               </motion.div>
             </div>

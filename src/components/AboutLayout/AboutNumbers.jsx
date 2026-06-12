@@ -64,14 +64,14 @@ const AboutNumber = () => {
 
           <div className="row g-0  " style={{width:"100% !important  "}}>
             {leadershipData.map((item, index) => (
-              <div key={index} className="col-lg-4 col-md-6 px-lg-5">
+              <div key={index} className=" col-md-4  px-lg-4">
                 <div className="card-content-wrapper text-center text-lg-center">
                   {/* HORIZONTAL ALIGNMENT FORCE */}
                   <h1 className="card-big-number d-flex justify-content-center justify-content-lg-center">
                     <SlotCounter value={item.count} baseDirection="up" />
                     <span className="stat-suffix">{item.suffix}</span>
                   </h1>
-                  <h5 className="card-desc-text">{item.title}</h5>
+                  <h5 className="card-desc-text mainsub">{item.title}</h5>
                 </div>
               </div>
             ))}

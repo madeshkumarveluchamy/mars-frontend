@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import heroImg from '../../assets/aboutbackgroundimage.png'; 
-// import heroImg from '../../assets/galleryhero.png'; // Path to your new 
+import heroImg from '../../assets/aboutbackgroundimage.webp'; 
+// import heroImg from '../../assets/galleryhero.webp'; // Path to your new 
 import "./css/GalleryHero.css";
 
 const GalleryHero = () => {
